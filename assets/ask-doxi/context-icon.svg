@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Document Icons" clip-path="url(#clip0_0_2872)">
+<g id="Document Icon Background">
+<path id="Subtract" opacity="0.75" d="M14.3754 1.24986C15.7559 1.25009 16.8753 2.36935 16.8754 3.74986V16.2499C16.8754 17.6304 15.7559 18.7496 14.3754 18.7499H5.62542C4.24471 18.7499 3.12542 17.6306 3.12542 16.2499V6.24986L7.50042 1.24986H14.3754Z" fill="#144EB2"/>
+<path id="Vector 1" opacity="0.75" d="M7.5 6.25V1.25L3.125 6.25H7.5Z" fill="black" fill-opacity="0.65"/>
+</g>
+<path id="W" d="M8.58154 12.2595L9.64355 8.125H10.2002L10.1379 9.19067L9.00268 13.457H8.42407L8.58154 12.2595ZM7.78686 8.125L8.64746 12.2266L8.72436 13.457H8.10913L6.875 8.125H7.78686ZM11.405 12.2156L12.2546 8.125H13.1702L11.936 13.457H11.3208L11.405 12.2156ZM10.4163 8.125L11.4673 12.2705L11.6211 13.457H11.0425L9.92554 9.19067L9.86694 8.125H10.4163Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_2872">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

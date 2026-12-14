@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Document Icons">
+<g id="Document Icon Background">
+<path id="Subtract" opacity="0.75" d="M34.5 3C37.8137 3 40.5 5.68629 40.5 9V39C40.5 42.3137 37.8137 45 34.5 45H13.5C10.1863 45 7.5 42.3137 7.5 39V15L18 3H34.5Z" fill="#144EB2"/>
+<path id="Vector 1" opacity="0.75" d="M18 15V3L7.5 15H18Z" fill="black" fill-opacity="0.65"/>
+</g>
+<path id="W" d="M20.5957 29.4229L23.1445 19.5H24.4805L24.3311 22.0576L21.6064 32.2969H20.2178L20.5957 29.4229ZM18.6885 19.5L20.7539 29.3438L20.9385 32.2969H19.4619L16.5 19.5H18.6885ZM27.3721 29.3174L29.4111 19.5H31.6084L28.6465 32.2969H27.1699L27.3721 29.3174ZM24.999 19.5L27.5215 29.4492L27.8906 32.2969H26.502L23.8213 22.0576L23.6807 19.5H24.999Z" fill="white"/>
+</g>
+</svg>

@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<title>SmartBridge – Create e-file assignment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="outlook-efile.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Navigation bar -->
+  <header class="navbar">
+    <div class="navbar__left">
+      <div class="navbar__brand">
+        <img src="assets/outlook-efile/grid-dots.svg" alt="" width="20" height="20">
+        <span class="navbar__title">Outlook</span>
+      </div>
+      <div class="navbar__search">
+        <img src="assets/outlook-efile/search.svg" alt="" width="20" height="20">
+        <span>Search</span>
+      </div>
+    </div>
+    <div class="navbar__avatar" aria-label="Account: JS">JS</div>
+  </header>
+
+  <!-- App rail -->
+  <nav class="rail" aria-label="Apps">
+    <div class="rail__group rail__group--top">
+      <div class="rail__active">
+        <div class="rail__active-bar"></div>
+        <img src="assets/outlook-efile/app-mail.svg" alt="Mail" width="20" height="20">
+      </div>
+      <div class="rail__list">
+        <button class="rail__btn" type="button" aria-label="Calendar"><img src="assets/outlook-efile/app-calendar.svg" alt="" width="20" height="20"></button>
+        <button class="rail__btn" type="button" aria-label="People"><img src="assets/outlook-efile/app-people.svg" alt="" width="20" height="20"></button>
+        <button class="rail__btn" type="button" aria-label="Files"><img src="assets/outlook-efile/app-attach.svg" alt="" width="20" height="20"></button>
+      </div>
+    </div>
+    <div class="rail__group rail__group--bottom">
+      <div class="rail__list">
+        <button class="rail__btn" type="button" aria-label="To Do"><span class="rail__todo"><img src="assets/outlook-efile/app-todo.svg" alt="" width="20" height="16.489"></span></button>
+        <button class="rail__btn" type="button" aria-label="Word"><img src="assets/outlook-efile/app-word.svg" alt="" width="20" height="20"></button>
+        <button class="rail__btn" type="button" aria-label="Excel"><img src="assets/outlook-efile/app-excel.svg" alt="" width="20" height="20"></button>
+        <button class="rail__btn" type="button" aria-label="PowerPoint"><img src="assets/outlook-efile/app-powerpoint.svg" alt="" width="20" height="20"></button>
+        <button class="rail__btn" type="button" aria-label="OneDrive"><img src="assets/outlook-efile/app-onedrive.svg" alt="" width="20" height="20"></button>
+      </div>
+      <button class="rail__btn" type="button" aria-label="More apps"><img src="assets/outlook-efile/app-folder.svg" alt="" width="24" height="24"></button>
+    </div>
+  </nav>
+
+  <!-- Ribbon tabs -->
+  <div class="tabs" role="tablist">
+    <div class="tabs__tab tabs__tab--selected" role="tab" aria-selected="true">
+      <span>Home</span>
+      <div class="tabs__underline"></div>
+    </div>
+    <div class="tabs__tab" role="tab" aria-selected="false">View</div>
+    <div class="tabs__tab" role="tab" aria-selected="false">Help</div>
+  </div>
+
+  <!-- Doxis toolbar -->
+  <div class="toolbar-wrap">
+    <div class="toolbar" role="toolbar" aria-label="Email actions">
+      <div class="toolbar__new">
+        <img src="assets/outlook-efile/line-horizontal.svg" alt="" width="20" height="20">
+        <div class="split-btn">
+          <button class="split-btn__main" type="button">
+            <img src="assets/outlook-efile/mail-white.svg" alt="" width="20" height="20">
+            <span>New email</span>
+          </button>
+          <button class="split-btn__drop" type="button" aria-label="More new email options">
+            <img src="assets/outlook-efile/chevron-white.svg" alt="" width="16" height="16">
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar__groups">
+        <div class="toolbar__group">
+          <div class="toolbar__items">
+            <button class="toolbar__item" type="button">
+              <img src="assets/outlook-efile/toolbar-delete.svg" alt="" width="20" height="20">
+              <span>Delete</span>
+            </button>
+            <button class="toolbar__item" type="button" disabled>
+              <img src="assets/outlook-efile/toolbar-archive.svg" alt="" width="20" height="20">
+              <span class="toolbar__label toolbar__label--archive">Archive</span>
+            </button>
+            <button class="toolbar__item" type="button" disabled>
+              <img src="assets/outlook-efile/shield-error.svg" alt="" width="20" height="20">
+              <span class="toolbar__label toolbar__label--dim">Report</span>
+            </button>
+            <button class="toolbar__item" type="button" disabled>
+              <img src="assets/outlook-efile/broom.svg" alt="" width="20" height="20">
+              <span class="toolbar__label toolbar__label--dim">Sweep</span>
+            </button>
+            <button class="toolbar__item toolbar__item--split" type="button" disabled>
+              <span class="toolbar__reply-inner">
+                <img src="assets/outlook-efile/folder-arrow-right.svg" alt="" width="20" height="20">
+                <span class="toolbar__label toolbar__label--dim">Move to</span>
+              </span>
+              <img src="assets/outlook-efile/chevron-toolbar.svg" alt="" width="12" height="12">
+            </button>
+          </div>
+          <div class="toolbar__sep"></div>
+        </div>
+
+        <div class="toolbar__right">
+          <div class="toolbar__group">
+            <button class="toolbar__item toolbar__item--split" type="button" disabled>
+              <span class="toolbar__reply-inner">
+                <img src="assets/outlook-efile/toolbar-reply-all.svg" alt="" width="20" height="20">
+                <span class="toolbar__label toolbar__label--dim">Reply</span>
+              </span>
+              <img src="assets/outlook-efile/chevron-toolbar.svg" alt="" width="12" height="12">
+            </button>
+            <div class="toolbar__sep"></div>
+          </div>
+
+          <div class="toolbar__cluster">
+            <div class="toolbar__pair">
+              <button class="toolbar__flag" type="button" aria-label="Flag">
+                <img src="assets/outlook-efile/flag.svg" alt="" width="20" height="20">
+                <img src="assets/outlook-efile/chevron-toolbar.svg" alt="" width="12" height="12">
+              </button>
+              <button type="button" aria-label="Pin" style="display:flex"><img src="assets/outlook-efile/pin.svg" alt="" width="20" height="20"></button>
+            </div>
+            <div class="toolbar__snooze">
+              <button class="toolbar__snooze-icons" type="button" aria-label="Snooze">
+                <img src="assets/outlook-efile/clock.svg" alt="" width="20" height="20">
+                <img src="assets/outlook-efile/chevron-toolbar.svg" alt="" width="12" height="12">
+              </button>
+              <div class="toolbar__tail">
+                <div class="toolbar__sep"></div>
+                <button class="toolbar__doxi" type="button" aria-label="Doxis"><img src="assets/outlook-efile/doxi-logo-small.svg" alt="" width="20" height="17.0455"></button>
+                <div class="toolbar__sep"></div>
+                <button type="button" aria-label="More actions" style="display:flex"><img src="assets/outlook-efile/toolbar-more.svg" alt="" width="20" height="20"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Folder pane -->
+  <nav class="organiser" aria-label="Folders">
+    <div class="organiser__section organiser__section--favorites">
+      <div class="organiser__heading">
+        <img src="assets/outlook-efile/chevron-nav.svg" alt="" width="16" height="16">
+        <span>Favorites</span>
+      </div>
+      <div class="organiser__list">
+        <button class="menu-btn" type="button" aria-current="true">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/mail-inbox-selected.svg" alt="" width="20" height="20"><span>Inbox</span></span>
+          <span class="menu-btn__count">2</span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/send.svg" alt="" width="20" height="20"><span>Sent Items</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/drafts.svg" alt="" width="20" height="20"><span>Drafts</span></span>
+          <span class="menu-btn__count">2</span>
+        </button>
+        <button class="menu-btn menu-btn--link" type="button">Add favourite</button>
+      </div>
+    </div>
+
+    <div class="organiser__section organiser__section--folders">
+      <div class="organiser__heading">
+        <img src="assets/outlook-efile/chevron-nav.svg" alt="" width="16" height="16">
+        <span>Folders</span>
+      </div>
+      <div class="organiser__list">
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/mail-inbox.svg" alt="" width="20" height="20"><span>Inbox</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/folder-prohibited.svg" alt="" width="20" height="20"><span>Junk Email</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/drafts.svg" alt="" width="20" height="20"><span>Drafts</span></span>
+          <span class="menu-btn__count">2</span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/send.svg" alt="" width="20" height="20"><span>Sent Items</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/delete.svg" alt="" width="20" height="20"><span>Deleted Items</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/archive.svg" alt="" width="20" height="20"><span>Archive</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/note.svg" alt="" width="20" height="20"><span>Notes</span></span>
+        </button>
+        <button class="menu-btn" type="button">
+          <span class="menu-btn__label"><img src="assets/outlook-efile/folder.svg" alt="" width="20" height="20"><span>Conversatio...</span></span>
+        </button>
+        <button class="menu-btn menu-btn--link" type="button">Create new fol...</button>
+      </div>
+    </div>
+
+    <div class="organiser__section">
+      <div class="organiser__heading">
+        <img src="assets/outlook-efile/chevron-nav.svg" alt="" width="16" height="16">
+        <span>Groups</span>
+      </div>
+      <button class="menu-btn menu-btn--link" type="button" style="width:187px">New group</button>
+    </div>
+  </nav>
+
+  <!-- Reading pane -->
+  <main class="reading">
+    <div class="email-head">
+      <div class="email-head__bar">
+        <div class="email-head__nav">
+          <button class="email-head__close" type="button">
+            <img src="assets/outlook-efile/dismiss.svg" alt="" width="16" height="16">
+            <span>Close</span>
+          </button>
+          <div class="email-head__paging">
+            <div class="email-head__sep"></div>
+            <div class="email-head__paging-links">
+              <span class="is-disabled">Previous</span>
+              <span>Next</span>
+            </div>
+          </div>
+        </div>
+        <div class="email-head__zoom">
+          <img src="assets/outlook-efile/zoom.svg" alt="" width="20" height="20">
+          <span class="email-head__zoom-chev"><img src="assets/outlook-efile/chevron-small.svg" alt="" width="12" height="12"></span>
+        </div>
+      </div>
+      <div class="email-head__subject">
+        <h1>Invoice INV-2026-0847 – Cloud Infrastructure Services June 2026</h1>
+        <div class="email-head__tag">
+          <img src="assets/outlook-efile/mail-inbox-check.svg" alt="" width="20" height="20">
+          <span class="email-head__tag-chev"><img src="assets/outlook-efile/chevron-small.svg" alt="" width="12" height="12"></span>
+        </div>
+      </div>
+    </div>
+
+    <article class="email">
+      <div class="email__actions">
+        <div class="email__from">
+          <div class="avatar" aria-hidden="true">S</div>
+          <div class="email__meta">
+            <p class="email__sender">Sender: Billing &lt;<a href="mailto:billing@cloudsecure-solutions.com">billing@cloudsecure-solutions.com</a>&gt;</p>
+            <p class="email__to"><span>To:</span><span>Jan Schmidt &lt;<a href="mailto:j.schmidt@doxis.com">j.schmidt@doxis.com</a>&gt;</span></p>
+          </div>
+        </div>
+        <div class="email__side">
+          <div class="email__icons">
+            <button type="button" aria-label="Reply"><img src="assets/outlook-efile/header-reply.svg" alt="" width="20" height="20"></button>
+            <button type="button" aria-label="Reply all"><img src="assets/outlook-efile/header-reply-all.svg" alt="" width="20" height="20"></button>
+            <button type="button" aria-label="Forward"><img src="assets/outlook-efile/header-forward.svg" alt="" width="20" height="20"></button>
+            <button type="button" aria-label="More"><img src="assets/outlook-efile/header-more.svg" alt="" width="20" height="20"></button>
+          </div>
+          <p class="email__date">Thu 26/01/2023 05:26</p>
+        </div>
+      </div>
+
+      <div class="email__body">
+        <p>Dear Jan Schmidt,</p>
+        <p></p>
+        <p>Please find attached invoice INV-2026-0847 for cloud infrastructure services provided in June 2026 under our master service agreement (Contract No. MSA-2024-118).</p>
+        <p></p>
+        <p>Invoice summary:</p>
+        <ul>
+          <li>Compute &amp; storage services: €8,450.00</li>
+          <li>Data transfer: €1,120.00</li>
+          <li>Support &amp; monitoring: €650.00</li>
+          <li>Total (excl. VAT): €10,220.00</li>
+          <li>Due date: 15 August 2026</li>
+        </ul>
+        <p></p>
+        <p>Payment details are listed on the attached PDF. Please let us know if you have any questions regarding this invoice.</p>
+        <p></p>
+        <p></p>
+        <p>Best regards,</p>
+        <p></p>
+        <p> <strong>Thomas Brandt</strong></p>
+        <p> Billing Department, CloudSecure Solutions GmbH</p>
+      </div>
+
+      <div class="email__footer">
+        <button class="email-btn" type="button">
+          <img src="assets/outlook-efile/arrow-reply.svg" alt="" width="20" height="20">
+          <span>Reply</span>
+        </button>
+        <button class="email-btn" type="button">
+          <img src="assets/outlook-efile/arrow-forward.svg" alt="" width="20" height="20">
+          <span>Forward</span>
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <!-- Ask Doxi side panel -->
+  <aside class="panel" id="panel" data-mode="ask" aria-labelledby="panel-title">
+    <header class="panel__header">
+      <button class="back-link back-link--header" type="button" id="back-to-ask">
+        <img src="assets/outlook-efile/arrow-narrow-left.svg" alt="" width="20" height="20">
+        <span>Back to Ask Doxi</span>
+      </button>
+      <div class="title-menu">
+        <button class="title-btn" type="button" id="title-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="title-menu">
+          <span class="doxi doxi--28" aria-hidden="true">
+            <span class="doxi__mark">
+              <img src="assets/ask-doxi/doxi-sm-1.svg" alt="">
+              <span class="doxi__layer"><img src="assets/ask-doxi/doxi-sm-2.svg" alt=""></span>
+            </span>
+          </span>
+          <h2 class="panel__heading" id="panel-title">Ask Doxi</h2>
+          <img class="title-btn__chev" src="assets/outlook-efile/chevron-down.svg" alt="" width="16" height="16">
+        </button>
+        <div class="menu" id="title-menu" role="menu" aria-labelledby="title-btn" hidden>
+          <button class="menu__item" type="button" role="menuitemradio" aria-checked="false" id="menu-manual">Manually create e-File Assignment</button>
+          <button class="menu__item" type="button" role="menuitem" id="menu-view">View e-File Assignments</button>
+        </div>
+      </div>
+      <button class="icon-btn" type="button" aria-label="Close"><img src="assets/ask-doxi/close.svg" alt="" width="22" height="22"></button>
+    </header>
+
+    <!-- Ask Doxi: empty conversation -->
+    <section class="panel-view panel-view--ask" id="view-ask" aria-label="Ask Doxi conversation">
+      <div class="ask-body">
+        <div class="suggest" role="group" aria-labelledby="suggest-intro">
+          <p class="suggest__intro" id="suggest-intro">Hi Vaibhavi, here are a few things you can do with this e-mail:</p>
+          <button class="suggest__btn" type="button">Create invoice approval workflow in Doxis web</button>
+          <button class="suggest__btn" type="button">Create e-File assignment in Doxis web</button>
+          <button class="suggest__btn" type="button">File attachments as documents in Doxis web</button>
+        </div>
+
+        <section class="thread msg--in" id="thread" aria-live="polite" aria-label="Doxi question" hidden>
+          <div class="msg msg--doxi">
+            <span class="doxi doxi--24 msg__avatar" aria-hidden="true">
+              <span class="doxi__mark">
+                <img src="assets/ask-doxi/doxi-sm-1.svg" alt="">
+                <span class="doxi__layer"><img src="assets/ask-doxi/doxi-sm-2.svg" alt=""></span>
+              </span>
+            </span>
+            <div class="msg__bubble">
+              <p>I found the e-File of &lsquo;Cloud Infrastructure Services&rsquo; in Doxis web. Do you want me to assign this e-mail to the e-File?</p>
+              <div class="msg__options" id="answer-options">
+                <button class="btn btn--primary btn--sm" type="button" data-answer="Yes">Yes</button>
+                <button class="btn btn--secondary btn--sm" type="button" data-answer="No">No</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="confirm" id="confirm" aria-live="polite" aria-label="Doxi confirmation" hidden>
+          <div class="msg msg--doxi">
+            <span class="doxi doxi--24 msg__avatar" aria-hidden="true">
+              <span class="doxi__mark">
+                <img src="assets/ask-doxi/doxi-sm-1.svg" alt="">
+                <span class="doxi__layer"><img src="assets/ask-doxi/doxi-sm-2.svg" alt=""></span>
+              </span>
+            </span>
+            <div class="msg__bubble"><p>Creating e-file assignment with below options</p></div>
+          </div>
+          <div class="sum-card">
+            <span class="sum-card__icon"><img src="assets/outlook-efile/summary-folder.svg" alt="" width="16" height="16"></span>
+            <div class="sum-card__text">
+              <p class="sum-card__title">Outlook folder</p>
+              <p class="sum-card__value">Finance</p>
+            </div>
+            <button class="sum-card__edit" type="button" aria-label="Change Outlook folder">Change</button>
+          </div>
+          <div class="sum-card">
+            <span class="sum-card__icon"><img src="assets/outlook-efile/summary-file-question.svg" alt="" width="16" height="16"></span>
+            <div class="sum-card__text">
+              <p class="sum-card__title">Item selection</p>
+              <p class="sum-card__value">Max 10 MB Attachments</p>
+            </div>
+            <button class="sum-card__edit" type="button" aria-label="Change Item selection">Change</button>
+          </div>
+          <div class="sum-card">
+            <span class="sum-card__icon"><img src="assets/outlook-efile/summary-folder.svg" alt="" width="16" height="16"></span>
+            <div class="sum-card__text">
+              <p class="sum-card__title">E-file</p>
+              <p class="sum-card__value">CloudSecure Solutions</p>
+            </div>
+            <button class="sum-card__edit" type="button" aria-label="Change E-file">Change</button>
+          </div>
+          <div class="sum-card">
+            <span class="sum-card__icon"><img src="assets/outlook-efile/summary-folder.svg" alt="" width="16" height="16"></span>
+            <div class="sum-card__text">
+              <p class="sum-card__title">E-file folder</p>
+              <p class="sum-card__value">CloudSecure Solutions GmbH</p>
+            </div>
+            <button class="sum-card__edit" type="button" aria-label="Change E-file folder">Change</button>
+          </div>
+          <div class="sum-card">
+            <span class="sum-card__icon"><img src="assets/outlook-efile/summary-file-download.svg" alt="" width="16" height="16"></span>
+            <div class="sum-card__text">
+              <p class="sum-card__title">Filing Format</p>
+              <p class="sum-card__value">Invoice Filing</p>
+            </div>
+            <button class="sum-card__edit" type="button" aria-label="Change Filing Format">Change</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="confirm-actions" id="confirm-actions" hidden>
+        <button class="btn btn--secondary" type="button" id="confirm-back"><span>Back</span></button>
+        <button class="btn btn--primary" type="button" id="confirm-create"><span>Create</span></button>
+      </div>
+
+      <div class="chat">
+        <div class="chat__box-wrap">
+          <form class="chatbox" id="chat-form">
+            <textarea class="chatbox__input" id="chat-input" rows="1" placeholder="Ask Doxi" aria-label="Ask Doxi"></textarea>
+            <div class="chatbox__bar">
+              <button class="icon-btn" type="button" aria-label="Add"><img src="assets/ask-doxi/plus.svg" alt="" width="22" height="22"></button>
+              <button class="send" type="submit" id="chat-send" aria-label="Send" disabled><img src="assets/ask-doxi/arrow-up.svg" alt="" width="16" height="16"></button>
+            </div>
+          </form>
+        </div>
+        <p class="chat__note"><img src="assets/ask-doxi/information.svg" alt="" width="14" height="14">AI helps, but responsibility is yours. Please verify the details.</p>
+      </div>
+    </section>
+
+    <!-- Manual assignment: create e-file assignment -->
+    <section class="panel-view panel-view--manual" id="view-manual" aria-label="Create e-file assignment" hidden>
+      <div class="panel__ref">
+        <h2 class="panel__heading manual-heading" id="manual-title" tabindex="-1">Manual e-File Assignment</h2>
+
+        <div class="progress" role="img" aria-label="Step 1 of 3">
+          <div class="progress__track">
+            <div class="progress__step" style="z-index:7"><img src="assets/outlook-efile/step-active.svg" alt="" width="32" height="32"></div>
+            <div class="progress__line" style="z-index:6"><img src="assets/outlook-efile/step-line.svg" alt="" width="110" height="2"></div>
+            <div class="progress__step progress__step--todo" style="z-index:5"></div>
+            <div class="progress__line" style="z-index:4"><img src="assets/outlook-efile/step-line.svg" alt="" width="110" height="2"></div>
+            <div class="progress__step progress__step--todo" style="z-index:3"></div>
+          </div>
+        </div>
+
+        <div class="step-label">
+          <p class="step-label__title">Step 1 of 3</p>
+          <p class="step-label__sub">Outlook folder</p>
+        </div>
+      </div>
+
+    <div class="panel__body">
+      <div class="field-group">
+        <p class="field-group__label">Selected folder</p>
+        <div class="field-group__cell">
+          <div class="field-group__folder">
+            <img src="assets/outlook-efile/folder-large.svg" alt="" width="32" height="32">
+            <span class="field-group__value">Finance</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <p class="field-group__label">Archive</p>
+        <div class="field-group__cell">
+          <span class="field-group__value">CloudSecure Solutions</span>
+        </div>
+      </div>
+
+      <div class="select">
+        <span class="select__label" id="item-selection-label">Item selection</span>
+        <button class="select__input" type="button" aria-haspopup="listbox" aria-labelledby="item-selection-label">
+          <span>Max 10 MB Attachments</span>
+          <img src="assets/outlook-efile/chevron-down.svg" alt="" width="16" height="16">
+        </button>
+      </div>
+
+      <div class="panel__actions">
+        <a class="btn btn--secondary" href="#"><span>Back</span></a>
+        <a class="btn btn--primary" href="#"><span>Next</span></a>
+      </div>
+    </div>
+
+    </section>
+  </aside>
+
+  <!-- View e-File assignments modal (Figma node 1899:148271) -->
+  <div class="modal" id="efiles-modal" hidden>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="efiles-title" aria-describedby="efiles-desc">
+      <div class="modal__head">
+        <h2 class="modal__title" id="efiles-title">E-file assignments</h2>
+        <p class="modal__sub" id="efiles-desc">View or edit your e-file assignments.</p>
+      </div>
+      <div class="efiles">
+        <table class="efiles__table">
+          <colgroup><col style="width:221px"><col style="width:133px"><col style="width:248px"><col style="width:252px"><col style="width:204px"><col></colgroup>
+          <thead>
+            <tr>
+              <th scope="col">Outlook folder</th>
+              <th scope="col">Status</th>
+              <th scope="col">E-file</th>
+              <th scope="col">E-file folder</th>
+              <th scope="col" class="efiles__center">Activated</th>
+              <th scope="col"><span class="sr-only">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" class="efiles__folder">Contracts</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">Contracts</td>
+              <td class="efiles__muted">Agreements</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="true" aria-label="Activated: Contracts to Contracts"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Contracts to Contracts"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">Customer Numbers</th>
+              <td><span class="badge badge--error"><img src="assets/outlook-efile/badge-dot-error.svg" alt="" width="8" height="8">Error</span></td>
+              <td class="efiles__muted">Customer DFG</td>
+              <td class="efiles__muted">Invoices</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="true" aria-label="Activated: Customer Numbers to Customer DFG"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Customer Numbers to Customer DFG"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">Contracts</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">Contract Management</td>
+              <td class="efiles__muted">Receipts</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="false" aria-label="Activated: Contracts to Contract Management"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Contracts to Contract Management"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">IT and System Access</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">New App</td>
+              <td class="efiles__muted">Purchase Orders</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="true" aria-label="Activated: IT and System Access to New App"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: IT and System Access to New App"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">Invoices</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">Invoices</td>
+              <td class="efiles__muted">Service Level Agreements</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="true" aria-label="Activated: Invoices to Invoices"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Invoices to Invoices"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">Insurance</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">Customer ABC</td>
+              <td class="efiles__muted">Non-Disclosure Agreements</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="false" aria-label="Activated: Insurance to Customer ABC"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Insurance to Customer ABC"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">Internal Communication</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">Team Documentation</td>
+              <td class="efiles__muted">Memorandums of Understanding</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="true" aria-label="Activated: Internal Communication to Team Documentation"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Internal Communication to Team Documentation"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+            <tr>
+              <th scope="row" class="efiles__folder">Projects</th>
+              <td><span class="badge badge--success"><img src="assets/outlook-efile/badge-dot-success.svg" alt="" width="8" height="8">Success</span></td>
+              <td class="efiles__muted">Design File</td>
+              <td class="efiles__muted">Sales Contracts</td>
+              <td class="efiles__center"><button class="toggle" type="button" role="switch" aria-checked="true" aria-label="Activated: Projects to Design File"><span class="toggle__knob"></span></button></td>
+              <td class="efiles__center"><button class="icon-util" type="button" aria-label="Delete assignment: Projects to Design File"><img src="assets/outlook-efile/trash.svg" alt="" width="16" height="16"></button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--secondary" type="button" id="efiles-close"><span>Close</span></button>
+        <button class="btn btn--primary" type="button" id="efiles-create"><span>Create e-file assignment</span></button>
+      </div>
+      <button class="modal__x" type="button" id="efiles-x" aria-label="Close"><img src="assets/outlook-efile/modal-close.svg" alt="" width="24" height="24"></button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  // Folder pane: click a folder to mark it as the current one.
+  document.querySelectorAll('.organiser .menu-btn:not(.menu-btn--link)').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.organiser .menu-btn[aria-current]').forEach(function (b) { b.removeAttribute('aria-current'); });
+      btn.setAttribute('aria-current', 'true');
+    });
+  });
+  // Ask Doxi <-> manual assignment
+  (function () {
+    var panel = document.getElementById('panel');
+    var ask = document.getElementById('view-ask'), manual = document.getElementById('view-manual');
+    var titleBtn = document.getElementById('title-btn'), menu = document.getElementById('title-menu');
+    var manualItem = document.getElementById('menu-manual');
+    function setMenu(open, returnFocus) {
+      menu.hidden = !open;
+      titleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) manualItem.focus();
+      else if (returnFocus) titleBtn.focus();
+    }
+    function setMode(mode) {
+      panel.dataset.mode = mode;
+      ask.hidden = mode !== 'ask';
+      manual.hidden = mode !== 'manual';
+      manualItem.setAttribute('aria-checked', mode === 'manual' ? 'true' : 'false');
+      panel.setAttribute('aria-labelledby', mode === 'manual' ? 'manual-title' : 'panel-title');
+      var target = mode === 'manual' ? document.getElementById('manual-title') : document.getElementById('chat-input');
+      if (target) target.focus({ preventScroll: true });
+    }
+    titleBtn.addEventListener('click', function () { setMenu(menu.hidden); });
+    manualItem.addEventListener('click', function () { setMenu(false, false); setMode('manual'); });
+    document.addEventListener('click', function (e) {
+      if (!menu.hidden && !e.target.closest('.title-menu')) setMenu(false, false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) { e.preventDefault(); setMenu(false, true); }
+    });
+    document.getElementById('back-to-ask').addEventListener('click', function () { setMode('ask'); });
+
+    // View e-File Assignments modal
+    var modal = document.getElementById('efiles-modal'), modalOpener = null;
+    function openModal() {
+      modalOpener = titleBtn;
+      modal.hidden = false;
+      document.getElementById('efiles-x').focus();
+    }
+    function closeModal() {
+      modal.hidden = true;
+      if (modalOpener) modalOpener.focus();
+    }
+    document.getElementById('menu-view').addEventListener('click', function () { setMenu(false, false); openModal(); });
+    document.getElementById('efiles-close').addEventListener('click', closeModal);
+    document.getElementById('efiles-x').addEventListener('click', closeModal);
+    document.getElementById('efiles-create').addEventListener('click', function () {
+      modal.hidden = true;
+      setMode('manual');
+    });
+    modal.addEventListener('mousedown', function (e) { if (e.target === modal) closeModal(); });
+    modal.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
+      if (e.key !== 'Tab') return;
+      var f = modal.querySelectorAll('button:not([disabled])');
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    modal.querySelector('tbody').addEventListener('click', function (e) {
+      var sw = e.target.closest('.toggle');
+      if (sw) { sw.setAttribute('aria-checked', sw.getAttribute('aria-checked') === 'true' ? 'false' : 'true'); return; }
+      var del = e.target.closest('.icon-util');
+      if (del) del.closest('tr').remove();
+    });
+
+    // Yes / No on Doxi's question
+    var thread = document.getElementById('thread');
+    // Doxi's question appears once the user presses Enter (see the chat input below).
+    var askBody = document.querySelector('.ask-body');
+    var confirmBox = document.getElementById('confirm'), confirmActions = document.getElementById('confirm-actions');
+    var options = document.getElementById('answer-options');
+    var reply = null, confirmTimer = null;
+    function scrollToEnd() { askBody.scrollTo({ top: askBody.scrollHeight, behavior: 'smooth' }); }
+    thread.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-answer]');
+      if (!btn) return;
+      options.hidden = true;
+      reply = document.createElement('div');
+      reply.className = 'msg msg--user msg--in';
+      var bubble = document.createElement('div');
+      bubble.className = 'msg__bubble';
+      bubble.textContent = btn.dataset.answer;
+      reply.appendChild(bubble);
+      thread.appendChild(reply);
+      if (btn.dataset.answer === 'Yes') {
+        confirmTimer = setTimeout(function () {
+          confirmBox.hidden = false;
+          confirmActions.hidden = false;
+          scrollToEnd();
+        }, 600);
+      }
+      scrollToEnd();
+    });
+
+    // Confirm step: Back undoes the answer, Create finishes the assignment.
+    var done = null, progress = null, finishTimer = null, stepTimers = [];
+    var AVATAR = '<span class="doxi doxi--24 msg__avatar" aria-hidden="true"><span class="doxi__mark"><img src="assets/ask-doxi/doxi-sm-1.svg" alt=""><span class="doxi__layer"><img src="assets/ask-doxi/doxi-sm-2.svg" alt=""></span></span></span>';
+    // Progress shown for ~10 s between Create and the congratulations message.
+    var PROGRESS_STEPS = [
+      { label: 'Creating the e-file in Doxis web', ms: 2000 },
+      { label: 'Creating the e-file folder', ms: 3000 },
+      { label: 'Filing the e-mail and its attachments', ms: 3000 },
+      { label: 'Linking the Outlook folder', ms: 2000 }
+    ];
+    function showCongrats() {
+      done = document.createElement('div');
+      done.className = 'msg msg--doxi msg--in';
+      done.innerHTML = AVATAR + '<div class="msg__bubble"><p>Congratulations! The e-file assignment has been created in Doxis web.</p><div class="msg__options"><button class="btn btn--text btn--sm" type="button">Open Doxis web</button></div></div>';
+      confirmBox.appendChild(done);
+      scrollToEnd();
+    }
+    function showProgress() {
+      var total = PROGRESS_STEPS.reduce(function (s, st) { return s + st.ms; }, 0);
+      progress = document.createElement('div');
+      progress.className = 'msg msg--doxi msg--in';
+      progress.innerHTML = AVATAR + '<div class="msg__bubble progress-msg">' +
+        '<p class="progress-msg__title" id="progress-title">Creating the e-file assignment\u2026</p>' +
+        '<div class="progress-bar" role="progressbar" aria-labelledby="progress-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress-bar__fill"></span></div>' +
+        '<ul class="progress-steps" aria-live="polite">' +
+        PROGRESS_STEPS.map(function (st) { return '<li data-state="todo"><span class="progress-steps__icon" aria-hidden="true"></span><span>' + st.label + '</span></li>'; }).join('') +
+        '</ul></div>';
+      confirmBox.appendChild(progress);
+      var items = progress.querySelectorAll('.progress-steps li');
+      var fill = progress.querySelector('.progress-bar__fill');
+      var bar = progress.querySelector('.progress-bar');
+      var elapsed = 0;
+      items[0].dataset.state = 'active';
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { fill.style.transition = 'width ' + total + 'ms linear'; fill.style.width = '100%'; });
+      });
+      PROGRESS_STEPS.forEach(function (st, i) {
+        elapsed += st.ms;
+        var at = elapsed;
+        stepTimers.push(setTimeout(function () {
+          items[i].dataset.state = 'done';
+          if (items[i + 1]) items[i + 1].dataset.state = 'active';
+          bar.setAttribute('aria-valuenow', String(Math.round(at / total * 100)));
+        }, at));
+      });
+      finishTimer = setTimeout(function () {
+        progress.querySelector('.progress-msg__title').textContent = 'The e-file assignment is ready.';
+        showCongrats();
+      }, total + 400);
+      scrollToEnd();
+    }
+    function resetConfirm() {
+      clearTimeout(confirmTimer);
+      confirmBox.hidden = true;
+      confirmActions.hidden = true;
+      clearTimeout(finishTimer);
+      stepTimers.forEach(clearTimeout); stepTimers = [];
+      if (progress) { progress.remove(); progress = null; }
+      if (done) { done.remove(); done = null; }
+      if (reply) { reply.remove(); reply = null; }
+      options.hidden = false;
+      document.getElementById('confirm-create').disabled = false;
+      document.getElementById('confirm-back').disabled = false;
+    }
+    document.getElementById('confirm-back').addEventListener('click', resetConfirm);
+    document.getElementById('confirm-create').addEventListener('click', function () {
+      confirmActions.hidden = true;
+      showProgress();
+    });
+
+    // Manually change a value on a summary card
+    confirmBox.addEventListener('click', function (e) {
+      var edit = e.target.closest('.sum-card__edit');
+      if (!edit) return;
+      var card = edit.closest('.sum-card');
+      var valueEl = card.querySelector('.sum-card__value');
+      var input = card.querySelector('.sum-card__input');
+      if (!input) {
+        input = document.createElement('input');
+        input.type = 'text';
+        input.className = 'sum-card__input';
+        input.value = valueEl.textContent;
+        input.setAttribute('aria-label', card.querySelector('.sum-card__title').textContent);
+        input.dataset.original = valueEl.textContent;
+        valueEl.hidden = true;
+        valueEl.after(input);
+        edit.textContent = 'Save';
+        input.focus();
+        input.select();
+      } else {
+        valueEl.textContent = input.value.trim() || input.dataset.original;
+        valueEl.hidden = false;
+        input.remove();
+        edit.textContent = 'Change';
+        edit.focus();
+      }
+    });
+    confirmBox.addEventListener('keydown', function (e) {
+      var input = e.target.closest('.sum-card__input');
+      if (!input) return;
+      var card = input.closest('.sum-card');
+      if (e.key === 'Enter') { e.preventDefault(); card.querySelector('.sum-card__edit').click(); }
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        input.value = input.dataset.original;
+        card.querySelector('.sum-card__edit').click();
+      }
+    });
+
+    var input = document.getElementById('chat-input'), send = document.getElementById('chat-send');
+    input.addEventListener('input', function () { send.disabled = !input.value.trim(); });
+    function revealQuestion() {
+      if (!thread.hidden) return;
+      input.value = '';
+      send.disabled = true;
+      thread.hidden = false;
+      scrollToEnd();
+    }
+    input.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' || e.shiftKey || e.isComposing) return;
+      e.preventDefault();
+      revealQuestion();
+    });
+    // Enter also works when nothing is focused yet (e.g. right after the page loads).
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && e.target === document.body && panel.dataset.mode === 'ask') revealQuestion();
+    });
+    document.getElementById('chat-form').addEventListener('submit', function (e) { e.preventDefault(); });
+  })();
+  // Panel links are placeholders in this static mockup.
+  document.querySelectorAll('.panel__actions a').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); });
+  });
+</script>
+</body>
+</html>

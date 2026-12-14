@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Insights">
+<path id="Vector" d="M12.1429 27.7H19.8571V30H12.1429V27.7ZM22.3077 20.4688C23.632 19.0819 25 17.6479 25 15.05C25 10.6121 20.9616 7 16 7C11.0384 7 7 10.6121 7 15.05C7 17.6777 8.37186 19.1072 9.70129 20.4895C10.1616 20.9702 10.6386 21.4682 11.095 22.0409C11.2801 22.2778 11.5836 23.1862 11.8549 24.25H10.8366V26.55H21.1634V24.25H20.1477C20.4216 23.184 20.7263 22.2731 20.9101 22.0362C21.3627 21.4578 21.8436 20.9552 22.3077 20.4688Z" fill="#FBBB71"/>
+<ellipse id="Ellipse 42" cx="16" cy="17.5" rx="4" ry="4.5" fill="#FFD7A8"/>
+<line id="Line 16" x1="4.69338" y1="8.86132" x2="6.86132" y2="10.3066" stroke-linecap="round" stroke="#FBBB71"/>
+<line id="Line 21" x1="26.8451" y1="8.68994" x2="24.6899" y2="10.0549" stroke-linecap="round" stroke="#FBBB71"/>
+<path id="Line 17" d="M9 5L10.8284 6.82843" stroke-linecap="round" stroke="#FBBB71"/>
+<path id="Line 19" d="M22.958 4.95612L21.0418 6.87228" stroke-linecap="round" stroke="#FBBB71"/>
+<path id="Line 18" d="M16 2V5" stroke-linecap="round" stroke="#FBBB71"/>
+</g>
+</svg>
